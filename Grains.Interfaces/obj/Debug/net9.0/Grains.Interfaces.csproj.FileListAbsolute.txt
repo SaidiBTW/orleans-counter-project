@@ -1,0 +1,12 @@
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/bin/Debug/net9.0/Grains.Interfaces.deps.json
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/bin/Debug/net9.0/Grains.Interfaces.dll
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/bin/Debug/net9.0/Grains.Interfaces.pdb
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/Grains.Interfaces.csproj.AssemblyReference.cache
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/Grains.Interfaces.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/Grains.Interfaces.AssemblyInfoInputs.cache
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/Grains.Interfaces.AssemblyInfo.cs
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/Grains.Interfaces.csproj.CoreCompileInputs.cache
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/Grains.Interfaces.dll
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/refint/Grains.Interfaces.dll
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/Grains.Interfaces.pdb
+/Users/sawala/Projects/dot/ClientCounter/Grains.Interfaces/obj/Debug/net9.0/ref/Grains.Interfaces.dll

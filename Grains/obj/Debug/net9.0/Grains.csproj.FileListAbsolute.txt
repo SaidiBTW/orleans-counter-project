@@ -1,0 +1,15 @@
+/Users/sawala/Projects/dot/ClientCounter/Grains/bin/Debug/net9.0/Grains.deps.json
+/Users/sawala/Projects/dot/ClientCounter/Grains/bin/Debug/net9.0/Grains.dll
+/Users/sawala/Projects/dot/ClientCounter/Grains/bin/Debug/net9.0/Grains.pdb
+/Users/sawala/Projects/dot/ClientCounter/Grains/bin/Debug/net9.0/Grains.Interfaces.dll
+/Users/sawala/Projects/dot/ClientCounter/Grains/bin/Debug/net9.0/Grains.Interfaces.pdb
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/Grains.csproj.AssemblyReference.cache
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/Grains.GeneratedMSBuildEditorConfig.editorconfig
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/Grains.AssemblyInfoInputs.cache
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/Grains.AssemblyInfo.cs
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/Grains.csproj.CoreCompileInputs.cache
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/Grains.csproj.Up2Date
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/Grains.dll
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/refint/Grains.dll
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/Grains.pdb
+/Users/sawala/Projects/dot/ClientCounter/Grains/obj/Debug/net9.0/ref/Grains.dll
